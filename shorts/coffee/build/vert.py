@@ -5,7 +5,22 @@ usage: python vert.py            -> writes ../project/index.html + compositions
 import glob, json, os, re, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+def find_root():
+    """Pipeline root (holds rig/, assets/, proj/): $SVP_ROOT, else a parent folder with rig/, else build/.svp_root (written by new_short.py)."""
+    if os.environ.get("SVP_ROOT"):
+        return os.environ["SVP_ROOT"]
+    d = HERE
+    while os.path.dirname(d) != d:
+        if os.path.isdir(os.path.join(d, "rig")) and os.path.isdir(os.path.join(d, "proj")):
+            return d
+        d = os.path.dirname(d)
+    f = os.path.join(HERE, ".svp_root")
+    if os.path.exists(f):
+        return open(f, encoding="utf-8").read().strip()
+    raise SystemExit("pipeline root not found: set SVP_ROOT")
+
+
+REPO = find_root()
 IL = os.path.join(REPO, "rig")
 sys.path.insert(0, IL)
 sys.path.insert(0, HERE)

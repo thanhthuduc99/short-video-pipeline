@@ -1,6 +1,8 @@
 """Snapshot one frame just after each key voice word, labelled, into ../stills/cues/_sheet.jpg."""
 import glob, os, shutil, subprocess, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "rig"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from vert import REPO  # noqa: E402
+sys.path.insert(0, os.path.join(REPO, "rig"))
 from PIL import Image, ImageDraw, ImageFont
 import shots
 

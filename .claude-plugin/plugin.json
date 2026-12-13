@@ -1,0 +1,8 @@
+{
+  "name": "short-video-pipeline",
+  "version": "0.1.0",
+  "description": "Make vertical history shorts in a chibi cartoon style as code (HyperFrames, AI voice, lip sync), then post them to many channels through Zernio with several Zernio keys.",
+  "author": { "name": "Thanh Vu Duc - Contentta" },
+  "repository": "https://github.com/thanhthuduc99/short-video-pipeline",
+  "keywords": ["video", "shorts", "hyperframes", "animation", "zernio", "social-media"]
+}

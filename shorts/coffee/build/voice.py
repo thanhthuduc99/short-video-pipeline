@@ -2,7 +2,7 @@
 Vivibe puts a stray sound ("stare", "street"...) at the start of every generation, and splits long text into chunks
 (each with its own stray sound). So the script is read in short groups of 2-3 sentences, each opened with a throwaway
 word that soaks up the stray sound and is cut off; every group is checked against the script and re-read if it fails.
-Key: VIVIBE_API_KEY env var or repo-root .env (never printed).
+Key: VIVIBE_API_KEY env var or a .env in a parent folder (never printed).
 usage: python voice.py take    -> ../vo/g<N>.wav per group (raw reads cached in g<N>_<try>.raw.wav), joined ../vo/take.wav
        python voice.py align   -> ../vo/voice.wav, timeline.json (cuts + word times), mouth.json (lip sync), script.txt
        python voice.py check   -> list problems in voice.wav against the script
@@ -35,14 +35,17 @@ LINES = {
 
 
 def key():
-    """VIVIBE_API_KEY from the environment, else from the repo-root .env (gitignored)."""
+    """VIVIBE_API_KEY from the environment, else from the nearest .env in this folder's parents (never printed)."""
     if os.environ.get("VIVIBE_API_KEY"):
         return os.environ["VIVIBE_API_KEY"]
-    env = os.path.join(HERE, "..", "..", "..", ".env")
-    m = re.search(r"^VIVIBE_API_KEY=(.*)$", open(env, encoding="utf-8").read(), re.M) if os.path.exists(env) else None
-    if not m:
-        raise SystemExit("set VIVIBE_API_KEY (env var or .env at the repo root)")
-    return m.group(1).strip().strip('"')
+    d = HERE
+    while os.path.dirname(d) != d:
+        env = os.path.join(d, ".env")
+        m = re.search(r"^VIVIBE_API_KEY=(.+)$", open(env, encoding="utf-8").read(), re.M) if os.path.isfile(env) else None
+        if m:
+            return m.group(1).strip().strip('"')
+        d = os.path.dirname(d)
+    raise SystemExit("set VIVIBE_API_KEY (env var or a .env file in a parent folder)")
 
 
 def rpc(method, inp):

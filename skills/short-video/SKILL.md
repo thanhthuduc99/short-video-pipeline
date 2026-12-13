@@ -1,23 +1,23 @@
 ---
-name: short-video-pipeline
-description: Make a vertical "The Entire History of X" short (1080x1920, 10-60 s) in the chibi cartoon style - flat 2D characters, painted backgrounds, paper-scrap captions, lip sync to an AI voice - rendered with HyperFrames. Use when asked to make a history short in this style, or to add a new short under shorts/.
+name: short-video
+description: Make a vertical "The Entire History of X" short (1080x1920, 10-60 s) in the chibi cartoon style - flat 2D characters, painted backgrounds, paper-scrap captions, lip sync to an AI voice - rendered with HyperFrames. Use when asked to make a short or reel in this style, "the entire history of X", or a chibi cartoon explainer short.
 ---
 
 # Short video pipeline
 
-Every short is code. One Python file per short (`shorts/<name>/build/shots.py`) draws each shot as SVG and times every caption and motion to the words of the voiceover.
+Every short is code. One Python file per short (`build/shots.py`) draws each shot as SVG and times every caption and motion to the words of the voiceover.
 
-Examples: `shorts/coffee` (45 s, 13 shots) and `shorts/tea` (11 s, 3 shots, the smallest working short).
+`${CLAUDE_PLUGIN_ROOT}` below is this plugin's folder. Examples: `${CLAUDE_PLUGIN_ROOT}/shorts/coffee` (45 s, 13 shots) and `${CLAUDE_PLUGIN_ROOT}/shorts/tea` (11 s, 3 shots, the template). Read `shorts/coffee/build/shots.py` before writing shots: it shows every scene type.
 
 ## Needs
 
 - Python 3.10+ with `numpy`, `Pillow`, `faster-whisper`
 - Node 18+ (`npx hyperframes@0.9.72`), ffmpeg on PATH
-- `VIVIBE_API_KEY` as an environment variable, or in `.env` at the repo root (copy `.env.example`). Never commit `.env`.
+- `VIVIBE_API_KEY` as an environment variable, or in a `.env` file in the short's folder or any parent folder. Never print or commit it.
 
 ## Steps for a new short
 
-1. Copy `shorts/tea` to `shorts/<name>`.
+1. `python ${CLAUDE_PLUGIN_ROOT}/scripts/new_short.py <folder for the short>` copies the tea template and links it to the rig. Put the short in the user's project, not in the plugin folder.
 2. Script: in `build/voice.py`, set `LINES` (one line = one shot, `s01`, `s02`...), `GROUPS` (2-3 lines per Vivibe read) and `NUM` (how digits in the script are spelled out, e.g. `"10": "ten"`). Change `VOICE` for another voice.
 3. Voice:
    - `python voice.py take`: reads each group, cuts the throwaway lead-in word, checks the read against the script with Whisper and re-reads failures. Output `vo/take.wav`.
@@ -26,8 +26,9 @@ Examples: `shorts/coffee` (45 s, 13 shots) and `shorts/tea` (11 s, 3 shots, the 
    - Time everything with `at(sid, "word")` and `end_of(sid, "word")`. Never use fixed seconds.
    - `SPEAKER` sets whose mouth follows the voice in each shot.
 5. Build and check: `python vert.py stills` writes `project/` and one still per shot in `stills/`. Look at every still before rendering.
-6. Render: in `project/`, run `npx --yes hyperframes@0.9.72 render -o ../out/<name>.mp4`.
-7. Mux the voice: run `python vert.py mux` in `build/`. It loudness-normalizes the voice to -14 LUFS and writes `out/<name>-vo.mp4`.
+6. Render: in `project/`, run `npx --yes hyperframes@0.9.72 render -o ../out/short.mp4`.
+7. Mux the voice: run `python vert.py mux` in `build/`. It loudness-normalizes the voice to -14 LUFS and writes `out/short-vo.mp4`. Check it with ffprobe (duration) and a contact sheet before handing it over.
+8. To post it, use the `zernio-post` skill.
 
 ## Style rules
 
@@ -45,7 +46,7 @@ Examples: `shorts/coffee` (45 s, 13 shots) and `shorts/tea` (11 s, 3 shots, the 
 - **Motion in every shot.** Every shot gets at least one move: a camera `push`, steam, a hop, a pop-in, or a prop that falls or slides on a voice word.
 - **Grades.** Use one grade per shot: `paper`, `day`, `warm` or `night`. Match the sky helper to it: `DAY`, `WARM` or `NIGHT`.
 
-## Rig map (`rig/`)
+## Rig map (`${CLAUDE_PLUGIN_ROOT}/rig/`)
 
 | Module | What it holds |
 |---|---|

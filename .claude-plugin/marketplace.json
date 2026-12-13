@@ -1,0 +1,14 @@
+{
+  "name": "short-video-pipeline",
+  "description": "Chibi history shorts as code, plus multi-channel posting through Zernio.",
+  "owner": {
+    "name": "Thanh Vu Duc - Contentta"
+  },
+  "plugins": [
+    {
+      "name": "short-video-pipeline",
+      "source": "./",
+      "description": "Chibi history shorts as code, plus multi-channel posting through Zernio."
+    }
+  ]
+}
