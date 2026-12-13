@@ -1,0 +1,7 @@
+[00.00] s01  The entire history of tea, in ten seconds.
+        The@0.33  entire@0.38  history@0.62  of@1.14  tea@1.49  in@1.96  10@2.12  seconds.@2.60
+[02.92] s02  In China, legend says a leaf fell into the emperor's hot water.
+        In@3.10  China,@3.12  legend@3.83  says@3.98  a@4.30  leaf@4.50  fell@4.68  into@4.94  the@5.18  emperor's@5.43  hot@5.78  water.@6.05
+[06.58] s03  Today, tea is the most popular drink on Earth after water.
+        Today,@6.78  tea@7.38  is@7.46  the@7.60  most@7.70  popular@8.22  drink@8.24  on@8.67  earth@8.72  after@8.96  water.@9.34
+[11.32] end

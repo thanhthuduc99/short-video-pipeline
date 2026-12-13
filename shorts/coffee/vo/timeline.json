@@ -1,0 +1,759 @@
+{
+ "total": 45.74,
+ "lines": {
+  "s01": {
+   "start": 0.34,
+   "cut": 0.0,
+   "text": "The entire history of coffee, in forty-five seconds.",
+   "words": [
+    [
+     "The",
+     0.0,
+     0.04
+    ],
+    [
+     "entire",
+     0.25,
+     0.32
+    ],
+    [
+     "history",
+     0.32,
+     0.78
+    ],
+    [
+     "of",
+     0.78,
+     1.02
+    ],
+    [
+     "coffee,",
+     1.11,
+     1.36
+    ],
+    [
+     "in",
+     1.77,
+     1.8
+    ],
+    [
+     "45",
+     1.8,
+     2.16
+    ],
+    [
+     "seconds.",
+     2.16,
+     2.72
+    ]
+   ],
+   "shot_dur": 3.6
+  },
+  "s02": {
+   "start": 4.05,
+   "cut": 3.6,
+   "text": "In Ethiopia, a goat herder saw his goats would not sleep.",
+   "words": [
+    [
+     "In",
+     0.0,
+     0.03
+    ],
+    [
+     "Ethiopia,",
+     0.29,
+     0.41
+    ],
+    [
+     "a",
+     0.75,
+     0.89
+    ],
+    [
+     "goat",
+     1.07,
+     1.17
+    ],
+    [
+     "herder",
+     1.17,
+     1.51
+    ],
+    [
+     "saw",
+     1.51,
+     1.73
+    ],
+    [
+     "his",
+     1.73,
+     1.97
+    ],
+    [
+     "goats",
+     1.97,
+     2.29
+    ],
+    [
+     "would",
+     2.43,
+     2.45
+    ],
+    [
+     "not",
+     2.45,
+     2.69
+    ],
+    [
+     "sleep,",
+     2.81,
+     3.09
+    ]
+   ],
+   "shot_dur": 3.825
+  },
+  "s03": {
+   "start": 7.62,
+   "cut": 7.425,
+   "text": "So he tried the berries, and he was wide awake.",
+   "words": [
+    [
+     "so",
+     0.0,
+     0.06
+    ],
+    [
+     "he",
+     0.06,
+     0.18
+    ],
+    [
+     "tried",
+     0.18,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.58
+    ],
+    [
+     "berries",
+     0.58,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     1.1
+    ],
+    [
+     "he",
+     1.1,
+     1.18
+    ],
+    [
+     "was",
+     1.18,
+     1.3
+    ],
+    [
+     "wide",
+     1.3,
+     1.52
+    ],
+    [
+     "awake.",
+     1.52,
+     1.76
+    ]
+   ],
+   "shot_dur": 2.31
+  },
+  "s04": {
+   "start": 9.94,
+   "cut": 9.735,
+   "text": "By the fourteen hundreds, Sufi monks in Yemen drank it to pray all night.",
+   "words": [
+    [
+     "By",
+     0.0,
+     0.02
+    ],
+    [
+     "the",
+     0.02,
+     0.12
+    ],
+    [
+     "1400s,",
+     0.49,
+     1.16
+    ],
+    [
+     "Sufi",
+     1.36,
+     1.6
+    ],
+    [
+     "monks",
+     1.6,
+     1.82
+    ],
+    [
+     "in",
+     1.82,
+     2.04
+    ],
+    [
+     "Yemen",
+     2.04,
+     2.28
+    ],
+    [
+     "drank",
+     2.28,
+     2.66
+    ],
+    [
+     "it",
+     2.66,
+     2.78
+    ],
+    [
+     "to",
+     2.78,
+     2.9
+    ],
+    [
+     "pray",
+     3.02,
+     3.1
+    ],
+    [
+     "all",
+     3.1,
+     3.28
+    ],
+    [
+     "night.",
+     3.28,
+     3.54
+    ]
+   ],
+   "shot_dur": 4.115
+  },
+  "s05": {
+   "start": 14.15,
+   "cut": 13.85,
+   "text": "Istanbul opened the first coffeehouses, called schools of the wise.",
+   "words": [
+    [
+     "Istanbul",
+     0.0,
+     0.07
+    ],
+    [
+     "opened",
+     0.44,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.73
+    ],
+    [
+     "first",
+     0.73,
+     0.95
+    ],
+    [
+     "coffee",
+     1.09,
+     1.27
+    ],
+    [
+     "houses,",
+     1.27,
+     1.61
+    ],
+    [
+     "called",
+     2.1,
+     2.21
+    ],
+    [
+     "Schools",
+     2.21,
+     2.51
+    ],
+    [
+     "of",
+     2.51,
+     2.81
+    ],
+    [
+     "the",
+     2.81,
+     2.93
+    ],
+    [
+     "Wise.",
+     2.93,
+     3.23
+    ]
+   ],
+   "shot_dur": 3.9
+  },
+  "s06": {
+   "start": 17.9,
+   "cut": 17.75,
+   "text": "Mecca tried to ban it. The ban didn't last.",
+   "words": [
+    [
+     "Mecca",
+     0.0,
+     0.3
+    ],
+    [
+     "tried",
+     0.37,
+     0.56
+    ],
+    [
+     "to",
+     0.56,
+     0.78
+    ],
+    [
+     "ban",
+     0.78,
+     0.98
+    ],
+    [
+     "it.",
+     0.98,
+     1.16
+    ],
+    [
+     "The",
+     1.68,
+     1.74
+    ],
+    [
+     "ban",
+     1.74,
+     1.94
+    ],
+    [
+     "didn't",
+     1.94,
+     2.32
+    ],
+    [
+     "last.",
+     2.32,
+     2.54
+    ]
+   ],
+   "shot_dur": 3.2
+  },
+  "s07": {
+   "start": 21.18,
+   "cut": 20.95,
+   "text": "In London, they were penny universities: coffee, news and debate for a penny.",
+   "words": [
+    [
+     "In",
+     0.0,
+     0.06
+    ],
+    [
+     "London,",
+     0.06,
+     0.44
+    ],
+    [
+     "they",
+     0.71,
+     0.74
+    ],
+    [
+     "were",
+     0.74,
+     0.9
+    ],
+    [
+     "penny",
+     1.03,
+     1.16
+    ],
+    [
+     "universities.",
+     1.16,
+     1.58
+    ],
+    [
+     "Coffee,",
+     2.18,
+     2.4
+    ],
+    [
+     "news,",
+     2.67,
+     2.86
+    ],
+    [
+     "and",
+     2.98,
+     3.12
+    ],
+    [
+     "debate",
+     3.12,
+     3.34
+    ],
+    [
+     "for",
+     3.55,
+     3.56
+    ],
+    [
+     "a",
+     3.56,
+     3.68
+    ],
+    [
+     "penny.",
+     3.8,
+     3.94
+    ]
+   ],
+   "shot_dur": 4.475
+  },
+  "s08": {
+   "start": 25.56,
+   "cut": 25.425,
+   "text": "At Lloyd's coffee house, merchants started insuring ships.",
+   "words": [
+    [
+     "At",
+     0.0,
+     0.02
+    ],
+    [
+     "Lloyd's",
+     0.02,
+     0.44
+    ],
+    [
+     "Coffee",
+     0.44,
+     0.64
+    ],
+    [
+     "House,",
+     0.77,
+     1.0
+    ],
+    [
+     "merchants",
+     1.34,
+     1.56
+    ],
+    [
+     "started",
+     1.87,
+     1.98
+    ],
+    [
+     "insuring",
+     1.98,
+     2.52
+    ],
+    [
+     "ships.",
+     2.52,
+     2.8
+    ]
+   ],
+   "shot_dur": 3.165
+  },
+  "s09": {
+   "start": 28.76,
+   "cut": 28.59,
+   "text": "Then, legend says, seeds reached Brazil hidden in a bouquet.",
+   "words": [
+    [
+     "Then,",
+     0.0,
+     0.38
+    ],
+    [
+     "legend",
+     0.52,
+     0.82
+    ],
+    [
+     "says,",
+     0.82,
+     1.22
+    ],
+    [
+     "seeds",
+     1.55,
+     1.86
+    ],
+    [
+     "reached",
+     1.86,
+     2.2
+    ],
+    [
+     "Brazil",
+     2.44,
+     2.62
+    ],
+    [
+     "hidden",
+     2.62,
+     3.04
+    ],
+    [
+     "in",
+     3.04,
+     3.22
+    ],
+    [
+     "a",
+     3.22,
+     3.32
+    ],
+    [
+     "bouquet.",
+     3.55,
+     3.64
+    ]
+   ],
+   "shot_dur": 4.33
+  },
+  "s10": {
+   "start": 33.19,
+   "cut": 32.92,
+   "text": "Today, Brazil grows one in three coffee beans on Earth.",
+   "words": [
+    [
+     "Today,",
+     0.0,
+     0.13
+    ],
+    [
+     "Brazil",
+     0.37,
+     0.65
+    ],
+    [
+     "grows",
+     0.65,
+     1.09
+    ],
+    [
+     "one",
+     1.09,
+     1.37
+    ],
+    [
+     "in",
+     1.37,
+     1.53
+    ],
+    [
+     "three",
+     1.53,
+     1.75
+    ],
+    [
+     "coffee",
+     1.95,
+     2.13
+    ],
+    [
+     "beans",
+     2.13,
+     2.45
+    ],
+    [
+     "on",
+     2.45,
+     2.69
+    ],
+    [
+     "Earth.",
+     2.83,
+     2.97
+    ]
+   ],
+   "shot_dur": 3.535
+  },
+  "s11": {
+   "start": 36.68,
+   "cut": 36.455,
+   "text": "And in eighteen eighty-four, Turin built the first espresso machine.",
+   "words": [
+    [
+     "And",
+     0.0,
+     0.08
+    ],
+    [
+     "in",
+     0.08,
+     0.2
+    ],
+    [
+     "1884,",
+     0.45,
+     0.84
+    ],
+    [
+     "Turin",
+     1.1,
+     1.3
+    ],
+    [
+     "built",
+     1.3,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.74
+    ],
+    [
+     "first",
+     1.74,
+     2.0
+    ],
+    [
+     "espresso",
+     2.32,
+     2.36
+    ],
+    [
+     "machine.",
+     2.36,
+     2.76
+    ]
+   ],
+   "shot_dur": 3.33
+  },
+  "s12": {
+   "start": 39.86,
+   "cut": 39.785,
+   "text": "Now we drink over two billion cups a day.",
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.08
+    ],
+    [
+     "we",
+     0.08,
+     0.2
+    ],
+    [
+     "drink",
+     0.2,
+     0.46
+    ],
+    [
+     "over",
+     0.46,
+     0.7
+    ],
+    [
+     "two",
+     0.9,
+     0.96
+    ],
+    [
+     "billion",
+     0.96,
+     1.28
+    ],
+    [
+     "cups",
+     1.58,
+     1.66
+    ],
+    [
+     "a",
+     1.66,
+     1.84
+    ],
+    [
+     "day.",
+     1.84,
+     2.02
+    ]
+   ],
+   "shot_dur": 2.29
+  },
+  "s13": {
+   "start": 42.13,
+   "cut": 42.075,
+   "text": "So next time you sip one, thank a goat.",
+   "words": [
+    [
+     "So",
+     0.0,
+     0.07
+    ],
+    [
+     "next",
+     0.07,
+     0.27
+    ],
+    [
+     "time",
+     0.45,
+     0.57
+    ],
+    [
+     "you",
+     0.57,
+     0.69
+    ],
+    [
+     "sip",
+     0.69,
+     0.93
+    ],
+    [
+     "one,",
+     1.05,
+     1.15
+    ],
+    [
+     "thank",
+     1.5,
+     1.59
+    ],
+    [
+     "a",
+     1.59,
+     1.71
+    ],
+    [
+     "goat.",
+     1.71,
+     1.91
+    ]
+   ],
+   "shot_dur": 3.665
+  }
+ }
+}

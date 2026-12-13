@@ -1,0 +1,27 @@
+[00.00] s01  The entire history of coffee, in forty-five seconds.
+        The@0.34  entire@0.59  history@0.66  of@1.12  coffee,@1.45  in@2.11  45@2.14  seconds.@2.50
+[03.60] s02  In Ethiopia, a goat herder saw his goats would not sleep.
+        In@4.05  Ethiopia,@4.34  a@4.80  goat@5.12  herder@5.22  saw@5.56  his@5.78  goats@6.02  would@6.48  not@6.50  sleep,@6.86
+[07.42] s03  So he tried the berries, and he was wide awake.
+        so@7.62  he@7.68  tried@7.80  the@8.06  berries@8.20  and@8.50  he@8.72  was@8.80  wide@8.92  awake.@9.14
+[09.73] s04  By the fourteen hundreds, Sufi monks in Yemen drank it to pray all night.
+        By@9.94  the@9.96  1400s,@10.43  Sufi@11.30  monks@11.54  in@11.76  Yemen@11.98  drank@12.22  it@12.60  to@12.72  pray@12.96  all@13.04  night.@13.22
+[13.85] s05  Istanbul opened the first coffeehouses, called schools of the wise.
+        Istanbul@14.15  opened@14.59  the@14.74  first@14.88  coffee@15.24  houses,@15.42  called@16.25  Schools@16.36  of@16.66  the@16.96  Wise.@17.08
+[17.75] s06  Mecca tried to ban it. The ban didn't last.
+        Mecca@17.90  tried@18.27  to@18.46  ban@18.68  it.@18.88  The@19.58  ban@19.64  didn't@19.84  last.@20.22
+[20.95] s07  In London, they were penny universities: coffee, news and debate for a penny.
+        In@21.18  London,@21.24  they@21.89  were@21.92  penny@22.21  universities.@22.34  Coffee,@23.36  news,@23.85  and@24.16  debate@24.30  for@24.73  a@24.74  penny.@24.98
+[25.43] s08  At Lloyd's coffee house, merchants started insuring ships.
+        At@25.56  Lloyd's@25.58  Coffee@26.00  House,@26.33  merchants@26.90  started@27.43  insuring@27.54  ships.@28.08
+[28.59] s09  Then, legend says, seeds reached Brazil hidden in a bouquet.
+        Then,@28.76  legend@29.28  says,@29.58  seeds@30.31  reached@30.62  Brazil@31.20  hidden@31.38  in@31.80  a@31.98  bouquet.@32.31
+[32.92] s10  Today, Brazil grows one in three coffee beans on Earth.
+        Today,@33.19  Brazil@33.56  grows@33.84  one@34.28  in@34.56  three@34.72  coffee@35.14  beans@35.32  on@35.64  Earth.@36.02
+[36.45] s11  And in eighteen eighty-four, Turin built the first espresso machine.
+        And@36.68  in@36.76  1884,@37.13  Turin@37.78  built@37.98  the@38.26  first@38.42  espresso@39.00  machine.@39.04
+[39.78] s12  Now we drink over two billion cups a day.
+        Now@39.86  we@39.94  drink@40.06  over@40.32  two@40.76  billion@40.82  cups@41.44  a@41.52  day.@41.70
+[42.08] s13  So next time you sip one, thank a goat.
+        So@42.13  next@42.20  time@42.58  you@42.70  sip@42.82  one,@43.18  thank@43.63  a@43.72  goat.@43.84
+[45.74] end

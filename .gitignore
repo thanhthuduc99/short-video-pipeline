@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# generated per short
+shorts/*/project/
+shorts/*/stills/
+shorts/*/out/
+shorts/*/vo/*.wav
+shorts/*/vo/_*/
+
+node_modules/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.log
